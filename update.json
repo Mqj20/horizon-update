@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v1.0.0/HorizonTV-1.0.0.apk",
+  "changelog": [
+    "إضافة مصادر جديدة",
+    "تحسين البحث والتصنيفات",
+    "إصلاح أخطاء المشغل"
+  ],
+  "forceUpdate": false
+}
