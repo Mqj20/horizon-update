@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:38:47.896Z",
-  "updatedAtMs": 1798238328092,
+  "updatedAt": "2026-12-25T22:38:54.912Z",
+  "updatedAtMs": 1798238334916,
   "sections": {
     "live": true,
     "matches": true,
@@ -20,10 +20,10 @@
     "telegramButton": true
   },
   "announcement": {
-    "id": "ann_1798238329167",
-    "enabled": true,
+    "id": "ann_1798238288431",
+    "enabled": false,
     "title": "إشعار هام",
-    "message": "تم النصب عليك علي ماستر",
+    "message": "تم النصب عليك",
     "buttonText": "حسناً",
     "buttonUrl": "",
     "showOnce": false
