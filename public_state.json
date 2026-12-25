@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:32:53.225Z",
-  "updatedAtMs": 1798230773525,
+  "updatedAt": "2026-12-25T20:39:41.145Z",
+  "updatedAtMs": 1798231181149,
   "sections": {
     "live": true,
     "matches": true,
@@ -14,7 +14,7 @@
     "xtream": false
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "مغلق حاليآ",
     "message": "مغلق حاليآ",
     "telegramButton": true
