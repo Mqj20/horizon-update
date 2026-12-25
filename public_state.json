@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25T19:24:45.098Z",
-  "updatedAtMs": 1798230561520,
+  "updatedAtMs": 1798230566366,
   "sections": {
     "live": true,
     "matches": true,
@@ -85,22 +85,7 @@
       "نشر GitHub Releases ومنع تضارب الحزم"
     ]
   },
-  "adminMatches": [
-    {
-      "id": "ys_87172185",
-      "homeTeam": "النفط",
-      "awayTeam": "غاز الشمال",
-      "homeLogo": "https://imgs.ysscores.com/teams/64/7661722514776.png",
-      "awayLogo": "https://imgs.ysscores.com/teams/64/8861760380650.png",
-      "league": "دوري نجوم العراق",
-      "timeLabel": "3:30 م",
-      "status": "live",
-      "channelName": "",
-      "streamUrl": "",
-      "kickoffEpochMs": 1798201800000,
-      "updatedAt": "2026-12-25T20:29:21.312Z"
-    }
-  ],
+  "adminMatches": [],
   "notifications": [
     {
       "id": "ntf_1798230535283",
@@ -121,6 +106,6 @@
       "createdAtMs": 1798226735881
     }
   ],
-  "matchesUpdatedAtMs": 1798230561520,
+  "matchesUpdatedAtMs": 1798230566366,
   "notifsUpdatedAtMs": 1798230535832
 }
