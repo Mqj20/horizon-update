@@ -2,9 +2,9 @@
   "versionName": "2.3.0",
   "versionCode": 20300,
   "forceUpdate": false,
-  "published": false,
-  "updateAvailable": false,
-  "apkUrl": "",
+  "published": true,
+  "updateAvailable": true,
+  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
   "fileSizeBytes": 9114424,
   "changelog": [
     "توحيد الخط الرسمي Thmanyah Sans والأيقونات في التطبيقين",
@@ -15,5 +15,5 @@
   "minSupportedVersionCode": 0,
   "disabledVersionCodes": [],
   "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار.",
-  "updatedAtMs": 1798224963505
+  "updatedAtMs": 1798224966142
 }
