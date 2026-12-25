@@ -2,11 +2,10 @@
   "versionName": "2.3.0",
   "versionCode": 20300,
   "forceUpdate": false,
-  "published": true,
-  "updateAvailable": true,
-  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
+  "published": false,
+  "updateAvailable": false,
+  "apkUrl": "",
   "fileSizeBytes": 9114424,
-  "publishedAt": "2026-12-25T18:55:58.105Z",
   "changelog": [
     "توحيد الخط الرسمي Thmanyah Sans والأيقونات في التطبيقين",
     "إصلاح سيرفر أوسكار وجعل TOD السيرفر الأول",
@@ -16,5 +15,5 @@
   "minSupportedVersionCode": 0,
   "disabledVersionCodes": [],
   "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار.",
-  "updatedAtMs": 1798224958105
+  "updatedAtMs": 1798224963505
 }
