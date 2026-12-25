@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:56:02.278Z",
-  "updatedAtMs": 1798224962281,
+  "updatedAt": "2026-12-25T18:56:04.897Z",
+  "updatedAtMs": 1798224964900,
   "sections": {
     "live": true,
     "matches": true,
@@ -68,7 +68,7 @@
   "apkUpdate": {
     "versionName": "2.3.0",
     "versionCode": 20300,
-    "published": false,
+    "published": true,
     "forceUpdate": false,
     "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
     "fileSizeBytes": 9114424,
