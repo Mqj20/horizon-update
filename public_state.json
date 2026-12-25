@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25T19:24:45.098Z",
-  "updatedAtMs": 1798230259820,
+  "updatedAtMs": 1798230535832,
   "sections": {
     "live": true,
     "matches": true,
@@ -103,6 +103,15 @@
   ],
   "notifications": [
     {
+      "id": "ntf_1798230535283",
+      "matchId": "ys_87172185",
+      "title": "مباشر الآن: النفط × غاز الشمال",
+      "message": "تابع القمة على HORIZON TV داخل HORIZON TV الآن",
+      "deepLink": "horizon://match/ys_87172185",
+      "deliverAtMs": 1798230535283,
+      "createdAtMs": 1798230535283
+    },
+    {
       "id": "ntf_1798226735881",
       "matchId": "ys_76725590",
       "title": "مباشر الآن: البنزرتي × ساقية الدائر",
@@ -113,5 +122,5 @@
     }
   ],
   "matchesUpdatedAtMs": 1798230259820,
-  "notifsUpdatedAtMs": 1798226736459
+  "notifsUpdatedAtMs": 1798230535832
 }
