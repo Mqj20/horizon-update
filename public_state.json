@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:37:35.357Z",
-  "updatedAtMs": 1798238255615,
+  "updatedAt": "2026-12-25T22:37:37.446Z",
+  "updatedAtMs": 1798238257452,
   "sections": {
     "live": true,
     "matches": true,
@@ -20,10 +20,10 @@
     "telegramButton": true
   },
   "announcement": {
-    "id": "ann_1798238256893",
+    "id": "ann_1798215037840",
     "enabled": true,
     "title": "إشعار هام",
-    "message": "تم النصب عليك يا علي ماستر ربع دينار ما صارف بس على كلود فلير صرفت",
+    "message": "نود اعلامكم بان التطبيق قيد الصيانة",
     "buttonText": "حسناً",
     "buttonUrl": "",
     "showOnce": false
