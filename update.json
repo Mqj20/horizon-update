@@ -1,10 +1,18 @@
 {
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v1.0.0/HorizonTV-1.2.0.apk",
+  "versionName": "2.3.0",
+  "versionCode": 20300,
+  "forceUpdate": false,
+  "published": true,
+  "updateAvailable": true,
+  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
+  "fileSizeBytes": 9114424,
   "changelog": [
-    "إضافة مصادر جديدة",
-    "تحسين البحث والتصنيفات",
-    "إصلاح أخطاء المشغل"
+    "خط Thmanyah Sans وأيقونات موحدة",
+    "إصلاح أوسكار وتقديم TOD أول سيرفر",
+    "الشريط الجوال للمباريات ومقترحات البانر من الأدمن",
+    "نشر GitHub مع منع تضارب الحزم"
   ],
-  "forceUpdate": false
+  "minSupportedVersionCode": 0,
+  "disabledVersionCodes": [],
+  "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
 }
