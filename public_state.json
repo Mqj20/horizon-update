@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T21:23:56.343Z",
-  "updatedAtMs": 1798233836608,
+  "updatedAt": "2026-12-25T21:24:14.414Z",
+  "updatedAtMs": 1798233854418,
   "sections": {
     "live": true,
     "matches": true,
@@ -40,9 +40,7 @@
     "bgColor": "#CC0B0F19",
     "speedSec": 26
   },
-  "disabledServers": [
-    "tod"
-  ],
+  "disabledServers": [],
   "disabledVodServers": [
     "vod_s3",
     "vod_s7",
