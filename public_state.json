@@ -1,0 +1,85 @@
+{
+  "updatedAt": "2026-12-25T18:55:59.309Z",
+  "updatedAtMs": 1798224959602,
+  "sections": {
+    "live": true,
+    "matches": true,
+    "movies": true,
+    "series": true,
+    "search": true,
+    "favorites": true,
+    "history": true,
+    "downloads": true,
+    "banner": true,
+    "xtream": false
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "مغلق حاليآ",
+    "message": "مغلق حاليآ",
+    "telegramButton": true
+  },
+  "announcement": {
+    "id": "ann_1798215037840",
+    "enabled": false,
+    "title": "إشعار هام",
+    "message": "نود اعلامكم بان التطبيق قيد الصيانة",
+    "buttonText": "حسناً",
+    "buttonUrl": "",
+    "showOnce": false
+  },
+  "ui": {
+    "welcomeTagline": "",
+    "disabledSectionMessage": "هذا القسم متوقف مؤقتاً من الإدارة."
+  },
+  "playerTicker": {
+    "enabled": false,
+    "badge": "عاجل",
+    "text": "",
+    "color": "#FFFFFF",
+    "bgColor": "#CC0B0F19",
+    "speedSec": 26
+  },
+  "disabledServers": [],
+  "disabledVodServers": [
+    "vod_s3",
+    "vod_s7",
+    "vod_xt5",
+    "vod_xt7",
+    "vod_xt9",
+    "vod_s6",
+    "vod_xt4",
+    "vod_xt6",
+    "vod_xt8",
+    "vod_srv1",
+    "vod_cee",
+    "vod_s5",
+    "vod_s4"
+  ],
+  "serverRenames": {
+    "abood_plus": "الباشا"
+  },
+  "customBanners": [],
+  "versionControl": {
+    "minSupportedVersionCode": 0,
+    "disabledVersionCodes": [],
+    "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
+  },
+  "apkUpdate": {
+    "versionName": "2.3.0",
+    "versionCode": 20300,
+    "published": true,
+    "forceUpdate": false,
+    "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
+    "fileSizeBytes": 9114424,
+    "publishedAt": "2026-12-25T18:55:59.309Z",
+    "githubTag": "v2.3.0",
+    "githubAssetName": "HORIZON_TV_v2.3.0_signed.apk",
+    "changelog": [
+      "توحيد الخط الرسمي Thmanyah Sans والأيقونات في التطبيقين",
+      "إصلاح سيرفر أوسكار وجعل TOD السيرفر الأول",
+      "الشريط الجوال للمباريات ومقترحات البانر من لوحة الإدارة",
+      "ربط التحديثات مع GitHub ومنع تضارب الحزم والنسخ الأقدم"
+    ]
+  }
+}
