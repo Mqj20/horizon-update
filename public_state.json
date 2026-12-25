@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:32:23.804Z",
-  "updatedAtMs": 1798230743807,
+  "updatedAt": "2026-12-25T20:32:53.225Z",
+  "updatedAtMs": 1798230773525,
   "sections": {
     "live": true,
     "matches": true,
@@ -14,7 +14,7 @@
     "xtream": false
   },
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "title": "مغلق حاليآ",
     "message": "مغلق حاليآ",
     "telegramButton": true
@@ -59,7 +59,30 @@
   "serverRenames": {
     "abood_plus": "الباشا"
   },
-  "customBanners": [],
+  "customBanners": [
+    {
+      "id": "pick_myseed_-1725155294",
+      "title": "فيلم صقر وكناريا 2026",
+      "subtitle": "سينما MySeed • فيلم",
+      "imageUrl": "https://myseed.sbs/wp-content/uploads/2026/10/2V2CvncmHamx9cvYnXSWFzY1kqb-scaled-300x450.webp",
+      "actionUrl": "https://myseed.sbs/%d9%81%d9%8a%d9%84%d9%85-%d8%b5%d9%82%d8%b1-%d9%88%d9%83%d9%86%d8%a7%d8%b1%d9%8a%d8%a7-2026/",
+      "badgeText": "ننصح بمشاهدته • فيلم",
+      "mediaType": "movie",
+      "vodItem": {
+        "id": "myseed_-1725155294",
+        "title": "فيلم صقر وكناريا 2026",
+        "serverId": "cinema",
+        "mediaType": "movie",
+        "mediaTypeLabel": "فيلم",
+        "logoUrl": "https://myseed.sbs/wp-content/uploads/2026/10/2V2CvncmHamx9cvYnXSWFzY1kqb-scaled-300x450.webp",
+        "backdropUrl": "https://myseed.sbs/wp-content/uploads/2026/10/2V2CvncmHamx9cvYnXSWFzY1kqb-scaled-300x450.webp",
+        "subtitle": "سينما MySeed • فيلم",
+        "isContainer": false,
+        "nodeUrl": "https://myseed.sbs/%d9%81%d9%8a%d9%84%d9%85-%d8%b5%d9%82%d8%b1-%d9%88%d9%83%d9%86%d8%a7%d8%b1%d9%8a%d8%a7-2026/",
+        "scriptId": "vod_myseed"
+      }
+    }
+  ],
   "versionControl": {
     "minSupportedVersionCode": 0,
     "disabledVersionCodes": [
