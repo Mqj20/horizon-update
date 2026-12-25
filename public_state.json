@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-25T19:24:45.098Z",
-  "updatedAtMs": 1798226685101,
+  "updatedAtMs": 1798226736459,
   "sections": {
     "live": true,
     "matches": true,
@@ -84,5 +84,17 @@
       "الشريط الجوال للمباريات + ننصح بمشاهدته في البانر",
       "نشر GitHub Releases ومنع تضارب الحزم"
     ]
-  }
+  },
+  "notifications": [
+    {
+      "id": "ntf_1798226735881",
+      "matchId": "ys_76725590",
+      "title": "مباشر الآن: البنزرتي × ساقية الدائر",
+      "message": "تابع القمة على HORIZON TV داخل HORIZON TV الآن",
+      "deepLink": "horizon://match/ys_76725590",
+      "deliverAtMs": 1798226735881,
+      "createdAtMs": 1798226735881
+    }
+  ],
+  "notifsUpdatedAtMs": 1798226736459
 }
