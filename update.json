@@ -7,10 +7,7 @@
   "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
   "fileSizeBytes": 9114424,
   "changelog": [
-    "خط Thmanyah Sans الرسمي وأيقونات موحدة",
-    "إصلاح سيرفر أوسكار وجعل TOD أول سيرفر",
-    "الشريط الجوال للمباريات ومقترحات البانر من الأدمن",
-    "نشر التحديثات عبر GitHub ومنع تضارب الحزم"
+    "تحسينات شاملة داخلية"
   ],
   "minSupportedVersionCode": 0,
   "disabledVersionCodes": [],
