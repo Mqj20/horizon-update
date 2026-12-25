@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:56:04.897Z",
-  "updatedAtMs": 1798224964900,
+  "updatedAt": "2026-12-25T19:22:47.156Z",
+  "updatedAtMs": 1798226567389,
   "sections": {
     "live": true,
     "matches": true,
@@ -66,20 +66,20 @@
     "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
   },
   "apkUpdate": {
-    "versionName": "2.3.0",
-    "versionCode": 20300,
+    "versionName": "2.3.1",
+    "versionCode": 20301,
     "published": true,
     "forceUpdate": false,
-    "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.0/HORIZON_TV_v2.3.0_signed.apk",
+    "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.1/HORIZON_TV_v2.3.1_signed.apk",
     "fileSizeBytes": 9114424,
-    "publishedAt": "2026-12-25T18:55:59.309Z",
-    "githubTag": "v2.3.0",
-    "githubAssetName": "HORIZON_TV_v2.3.0_signed.apk",
+    "publishedAt": "2026-12-25T19:22:47.156Z",
+    "githubTag": "v2.3.1",
+    "githubAssetName": "HORIZON_TV_v2.3.1_signed.apk",
     "changelog": [
-      "توحيد الخط الرسمي Thmanyah Sans والأيقونات في التطبيقين",
-      "إصلاح سيرفر أوسكار وجعل TOD السيرفر الأول",
-      "الشريط الجوال للمباريات ومقترحات البانر من لوحة الإدارة",
-      "ربط التحديثات مع GitHub ومنع تضارب الحزم والنسخ الأقدم"
+      "خط Thmanyah Sans وأيقونات 2dp موحدة",
+      "إصلاح أوسكار V3 بالكامل وتقديم TOD أول سيرفر",
+      "الشريط الجوال للمباريات + ننصح بمشاهدته في البانر",
+      "نشر GitHub Releases ومنع تضارب الحزم"
     ]
   }
 }
