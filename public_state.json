@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:37:37.446Z",
-  "updatedAtMs": 1798238257452,
+  "updatedAt": "2026-12-25T22:37:42.311Z",
+  "updatedAtMs": 1798238262518,
   "sections": {
     "live": true,
     "matches": true,
@@ -20,7 +20,7 @@
     "telegramButton": true
   },
   "announcement": {
-    "id": "ann_1798215037840",
+    "id": "ann_1798238263196",
     "enabled": true,
     "title": "إشعار هام",
     "message": "نود اعلامكم بان التطبيق قيد الصيانة",
