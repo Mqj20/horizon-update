@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T12:52:46.845Z",
-  "updatedAtMs": 1798289567141,
+  "updatedAt": "2026-12-26T12:53:28.673Z",
+  "updatedAtMs": 1798289608947,
   "sections": {
     "live": true,
     "matches": true,
@@ -59,7 +59,8 @@
     "vod_s4"
   ],
   "serverRenames": {
-    "abood_plus": "الباشا"
+    "abood_plus": "الباشا",
+    "mytv_plus": "mytv-plus-للعراق فقط"
   },
   "customBanners": [
     {
