@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:38:54.912Z",
-  "updatedAtMs": 1798238334916,
+  "updatedAt": "2026-12-26T12:50:28.633Z",
+  "updatedAtMs": 1798289428637,
   "sections": {
     "live": true,
     "matches": true,
@@ -87,7 +87,8 @@
     "minSupportedVersionCode": 0,
     "disabledVersionCodes": [
       20100,
-      20200
+      20200,
+      20301
     ],
     "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
   },
