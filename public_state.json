@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T12:53:28.673Z",
-  "updatedAtMs": 1798289608947,
+  "updatedAt": "2026-12-26T12:54:21.755Z",
+  "updatedAtMs": 1798289662105,
   "sections": {
     "live": true,
     "matches": true,
@@ -20,10 +20,10 @@
     "telegramButton": true
   },
   "announcement": {
-    "id": "ann_1798238288431",
-    "enabled": false,
+    "id": "ann_1798289662832",
+    "enabled": true,
     "title": "إشعار هام",
-    "message": "تم النصب عليك",
+    "message": "شكرآ لكم على أستخدام هوايزن تيفي",
     "buttonText": "حسناً",
     "buttonUrl": "",
     "showOnce": false
