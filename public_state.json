@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T17:35:01.198Z",
-  "updatedAtMs": 1798392901491,
+  "updatedAt": "2026-12-27T19:06:29.001Z",
+  "updatedAtMs": 1798398389005,
   "sections": {
     "live": false,
     "matches": true,
@@ -21,7 +21,7 @@
   },
   "announcement": {
     "id": "ann_1798289662832",
-    "enabled": true,
+    "enabled": false,
     "title": "إشعار هام",
     "message": "شكرآ لكم على أستخدام هوايزن تيفي",
     "buttonText": "حسناً",
