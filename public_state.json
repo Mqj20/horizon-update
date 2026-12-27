@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T19:06:29.001Z",
-  "updatedAtMs": 1798398389005,
+  "updatedAt": "2026-12-27T19:06:37.123Z",
+  "updatedAtMs": 1798398397128,
   "sections": {
-    "live": false,
+    "live": true,
     "matches": true,
     "movies": true,
     "series": true,
@@ -21,7 +21,7 @@
   },
   "announcement": {
     "id": "ann_1798289662832",
-    "enabled": false,
+    "enabled": true,
     "title": "إشعار هام",
     "message": "شكرآ لكم على أستخدام هوايزن تيفي",
     "buttonText": "حسناً",
