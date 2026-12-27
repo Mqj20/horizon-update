@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:42:57.300Z",
-  "updatedAtMs": 1798400577558,
+  "updatedAt": "2026-12-27T20:58:01.298Z",
+  "updatedAtMs": 1798405081303,
   "sections": {
     "live": true,
     "matches": true,
@@ -41,7 +41,8 @@
     "speedSec": 26
   },
   "disabledServers": [
-    "fallaka"
+    "fallaka",
+    "ahmad"
   ],
   "disabledVodServers": [
     "vod_s3",
