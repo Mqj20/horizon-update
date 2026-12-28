@@ -1,20 +1,25 @@
 {
-  "versionName": "2.3.1",
-  "versionCode": 20301,
+  "versionName": "3.0.0",
+  "versionCode": 30000,
   "forceUpdate": false,
   "published": true,
   "updateAvailable": true,
-  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.1/HORIZON_TV_v2.3.1_signed.apk",
-  "fileSizeBytes": 9114424,
-  "publishedAt": "2026-12-25T19:22:46.003Z",
+  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v3.0.0/HORIZON_TV_v3.0.0_signed.apk",
+  "fileSizeBytes": 8957994,
+  "publishedAt": "2026-12-28T20:21:32.508Z",
   "changelog": [
-    "خط Thmanyah Sans وأيقونات 2dp موحدة",
-    "إصلاح أوسكار V3 بالكامل وتقديم TOD أول سيرفر",
-    "الشريط الجوال للمباريات + ننصح بمشاهدته في البانر",
-    "نشر GitHub Releases ومنع تضارب الحزم"
+    "إصلاح سيرفر فلاكة Fallaka للبث المباشر",
+    "إصلاح سيرفر أوسكار Oscar للبث المباشر",
+    "إضافة سيرفر HORIZON PLUS • هورايزن بلس للأفلام والمسلسلات",
+    "هوية ملكية جديدة: ذهبي ملكي ومرصد داكن وأيقونة جديدة",
+    "مركز الحماية والرقابة الأسرية في تطبيق الإدارة",
+    "تحسينات عامة في الأداء والاستقرار"
   ],
   "minSupportedVersionCode": 0,
-  "disabledVersionCodes": [],
+  "disabledVersionCodes": [
+    20100,
+    20200
+  ],
   "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار.",
-  "updatedAtMs": 1798226566003
+  "updatedAtMs": 1798489292508
 }
