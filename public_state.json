@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T19:48:59.595Z",
-  "updatedAtMs": 1798487339601,
+  "updatedAt": "2026-12-28T20:21:33.968Z",
+  "updatedAtMs": 1798489294214,
   "sections": {
     "live": true,
     "matches": true,
@@ -72,20 +72,22 @@
     "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
   },
   "apkUpdate": {
-    "versionName": "2.3.1",
-    "versionCode": 20301,
+    "versionName": "3.0.0",
+    "versionCode": 30000,
     "published": true,
     "forceUpdate": false,
-    "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v2.3.1/HORIZON_TV_v2.3.1_signed.apk",
-    "fileSizeBytes": 9114424,
-    "publishedAt": "2026-12-25T19:22:47.156Z",
-    "githubTag": "v2.3.1",
-    "githubAssetName": "HORIZON_TV_v2.3.1_signed.apk",
+    "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v3.0.0/HORIZON_TV_v3.0.0_signed.apk",
+    "fileSizeBytes": 8957994,
+    "publishedAt": "2026-12-28T20:21:33.968Z",
+    "githubTag": "v3.0.0",
+    "githubAssetName": "HORIZON_TV_v3.0.0_signed.apk",
     "changelog": [
-      "خط Thmanyah Sans وأيقونات 2dp موحدة",
-      "إصلاح أوسكار V3 بالكامل وتقديم TOD أول سيرفر",
-      "الشريط الجوال للمباريات + ننصح بمشاهدته في البانر",
-      "نشر GitHub Releases ومنع تضارب الحزم"
+      "إصلاح سيرفر فلاكة Fallaka للبث المباشر",
+      "إصلاح سيرفر أوسكار Oscar للبث المباشر",
+      "إضافة سيرفر HORIZON PLUS • هورايزن بلس للأفلام والمسلسلات",
+      "هوية ملكية جديدة: ذهبي ملكي ومرصد داكن وأيقونة جديدة",
+      "مركز الحماية والرقابة الأسرية في تطبيق الإدارة",
+      "تحسينات عامة في الأداء والاستقرار"
     ]
   },
   "adminMatches": [],
