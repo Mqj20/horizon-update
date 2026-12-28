@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T20:35:43.557Z",
-  "updatedAtMs": 1798490143834,
+  "updatedAt": "2026-12-28T20:35:44.735Z",
+  "updatedAtMs": 1798490144971,
   "sections": {
     "live": true,
     "matches": true,
@@ -41,8 +41,7 @@
     "speedSec": 26
   },
   "disabledServers": [
-    "ahmad",
-    "yacine"
+    "ahmad"
   ],
   "disabledVodServers": [
     "vod_s3",
