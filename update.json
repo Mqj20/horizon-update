@@ -1,25 +1,25 @@
 {
-  "versionName": "3.0.0",
-  "versionCode": 30000,
+  "versionName": "5.0.0",
+  "versionCode": 50000,
   "forceUpdate": false,
   "published": true,
   "updateAvailable": true,
-  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v3.0.0/HORIZON_TV_v3.0.0_signed.apk",
-  "fileSizeBytes": 8957994,
-  "publishedAt": "2026-12-28T20:21:32.508Z",
+  "apkUrl": "https://github.com/Mqj20/horizon-update/releases/download/v5.0.0/HORIZON_v5.0.0_signed.apk",
+  "fileSizeBytes": 10262451,
+  "publishedAt": "2026-12-29T15:14:22.556Z",
   "changelog": [
-    "إصلاح سيرفر فلاكة Fallaka للبث المباشر",
-    "إصلاح سيرفر أوسكار Oscar للبث المباشر",
-    "إضافة سيرفر HORIZON PLUS • هورايزن بلس للأفلام والمسلسلات",
-    "هوية ملكية جديدة: ذهبي ملكي ومرصد داكن وأيقونة جديدة",
-    "مركز الحماية والرقابة الأسرية في تطبيق الإدارة",
-    "تحسينات عامة في الأداء والاستقرار"
+    "إعادة هيكلة كاملة بـ Jetpack Compose و Material 3 لتجربة أخف وأسرع",
+    "دعم متكامل للهاتف والتابلت والتلفاز (TV / TV Box)",
+    "أعلام دول حقيقية عالية الدقة للغات الأربع (العربية، الكردية، الفارسية، الإنجليزية)",
+    "فصل دقيق للإحصائيات بين المستخدمين والتلفاز والهاتف",
+    "حماية وأمان محدثان مع الحفاظ على الأيقونات الـ 12 المتغيرة مع الثيم"
   ],
   "minSupportedVersionCode": 0,
   "disabledVersionCodes": [
     20100,
-    20200
+    20200,
+    20301
   ],
   "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار.",
-  "updatedAtMs": 1798489292508
+  "updatedAtMs": 1798557262556
 }
