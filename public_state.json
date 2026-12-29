@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29T15:37:18.493Z",
-  "updatedAtMs": 1798558701580,
+  "updatedAtMs": 1798558711819,
   "sections": {
     "live": true,
     "matches": true,
@@ -168,6 +168,20 @@
   },
   "adminMatches": [
     {
+      "id": "ys_5795594",
+      "homeTeam": "توتنهام",
+      "awayTeam": "برايتون",
+      "homeLogo": "https://imgs.ysscores.com/teams/64/2501692467226.png",
+      "awayLogo": "https://imgs.ysscores.com/teams/64/2271696710594.png",
+      "league": "الدوري الإنجليزي",
+      "timeLabel": "10:30 م",
+      "status": "upcoming",
+      "channelName": "",
+      "streamUrl": "",
+      "kickoffEpochMs": 1798572600000,
+      "updatedAt": "2026-12-29T15:38:31.591Z"
+    },
+    {
       "id": "ys_6366046",
       "homeTeam": "الشارقة",
       "awayTeam": "النصر",
@@ -234,6 +248,6 @@
       "createdAtMs": 1798226735881
     }
   ],
-  "matchesUpdatedAtMs": 1798558701580,
+  "matchesUpdatedAtMs": 1798558711819,
   "notifsUpdatedAtMs": 1798557539697
 }
