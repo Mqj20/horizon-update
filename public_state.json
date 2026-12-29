@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29T15:14:24.082Z",
-  "updatedAtMs": 1798557264334,
+  "updatedAtMs": 1798557539697,
   "sections": {
     "live": true,
     "matches": true,
@@ -168,6 +168,15 @@
   "adminMatches": [],
   "notifications": [
     {
+      "id": "ntf_1798557539198",
+      "matchId": "ys_6366046",
+      "title": "مباشر الآن: الشارقة × النصر",
+      "message": "شاهد المباراة الآن داخل HORIZON",
+      "deepLink": "horizon://match/ys_6366046",
+      "deliverAtMs": 1798557539198,
+      "createdAtMs": 1798557539198
+    },
+    {
       "id": "ntf_1798493524059",
       "matchId": "ys_97952283",
       "title": "مباشر الآن: الميناء × الشرطة",
@@ -196,5 +205,5 @@
     }
   ],
   "matchesUpdatedAtMs": 1798230573095,
-  "notifsUpdatedAtMs": 1798493524574
+  "notifsUpdatedAtMs": 1798557539697
 }
