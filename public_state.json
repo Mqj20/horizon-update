@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29T15:37:18.493Z",
-  "updatedAtMs": 1798558693224,
+  "updatedAtMs": 1798558701580,
   "sections": {
     "live": true,
     "matches": true,
@@ -168,6 +168,20 @@
   },
   "adminMatches": [
     {
+      "id": "ys_6366046",
+      "homeTeam": "الشارقة",
+      "awayTeam": "النصر",
+      "homeLogo": "https://imgs.ysscores.com/teams/64/1811690300800.png",
+      "awayLogo": "https://imgs.ysscores.com/teams/64/7031758628390.png",
+      "league": "دوري أدنوك للمحترفين",
+      "timeLabel": "3:55 م",
+      "status": "live",
+      "channelName": "",
+      "streamUrl": "",
+      "kickoffEpochMs": 1798548900000,
+      "updatedAt": "2026-12-29T15:38:21.323Z"
+    },
+    {
       "id": "ys_97142007",
       "homeTeam": "الطلبة",
       "awayTeam": "الموصل",
@@ -220,6 +234,6 @@
       "createdAtMs": 1798226735881
     }
   ],
-  "matchesUpdatedAtMs": 1798558693224,
+  "matchesUpdatedAtMs": 1798558701580,
   "notifsUpdatedAtMs": 1798557539697
 }
