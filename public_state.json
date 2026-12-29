@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:41:18.723Z",
-  "updatedAtMs": 1798544479144,
+  "updatedAt": "2026-12-29T13:27:04.148Z",
+  "updatedAtMs": 1798550824491,
   "sections": {
     "live": true,
     "matches": true,
@@ -16,8 +16,7 @@
   "maintenance": {
     "enabled": false,
     "title": "مغلق حاليآ",
-    "message": "مغلق حاليآ",
-    "telegramButton": true
+    "message": "مغلق حاليآ"
   },
   "announcement": {
     "id": "ann_1798289662832",
@@ -30,7 +29,71 @@
   },
   "ui": {
     "welcomeTagline": "",
-    "disabledSectionMessage": "هذا القسم متوقف مؤقتاً من الإدارة."
+    "disabledSectionMessage": "هذا القسم متوقف مؤقتاً من الإدارة.",
+    "enabledLanguages": [
+      "ar",
+      "ckb",
+      "fa",
+      "en"
+    ],
+    "defaultLanguage": "ar",
+    "enabledThemes": [
+      "royal_violet",
+      "ocean_blue",
+      "velvet_pink",
+      "titanium_gray",
+      "emerald_night",
+      "cinema_gold",
+      "crimson_ruby",
+      "oled_midnight",
+      "sapphire_teal",
+      "sunset_coral",
+      "arctic_cyan",
+      "amber_bronze"
+    ],
+    "defaultTheme": "royal_violet",
+    "navTabs": [
+      "home",
+      "live",
+      "matches",
+      "cinema",
+      "history",
+      "settings"
+    ],
+    "homeRowOrder": [
+      "hero",
+      "live_servers",
+      "matches",
+      "continue_watching",
+      "latest_movies",
+      "latest_series"
+    ],
+    "texts": {
+      "ar": {},
+      "ckb": {},
+      "fa": {},
+      "en": {}
+    }
+  },
+  "player": {
+    "defaultEngine": "media3",
+    "autoSwitchServer": true,
+    "defaultQuality": "auto",
+    "watermarkEnabled": true,
+    "watermarkText": "HORIZON TV",
+    "watermarkOpacity": 0.35,
+    "forceFlagSecure": false
+  },
+  "featureFlags": {
+    "aiAssistant": true,
+    "subtitles": true,
+    "downloads": true,
+    "pip": true,
+    "casting": true,
+    "reminders": true,
+    "autoTranslateSynopsis": true,
+    "shimmerLoading": true,
+    "tvFocusZoom": true
   },
   "playerTicker": {
     "enabled": false,
@@ -58,6 +121,18 @@
     "vod_s5",
     "vod_s4"
   ],
+  "security": {
+    "blockScreenshots": false,
+    "blockVpnSniffer": true,
+    "allowCleartextStreams": true,
+    "pinLockEnabled": false,
+    "lockedSections": [],
+    "lockedServers": [],
+    "curfewEnabled": false,
+    "curfewStart": "22:00",
+    "curfewEnd": "06:00",
+    "curfewMessage": "التشغيل متوقف حالياً وفق الرقابة الأسرية."
+  },
   "serverRenames": {
     "abood_plus": "الباشا",
     "mytv_plus": "mytv-plus-للعراق فقط"
@@ -68,7 +143,8 @@
     "disabledVersionCodes": [
       20100,
       20200,
-      20301
+      20301,
+      30000
     ],
     "disabledVersionMessage": "تم إيقاف هذه النسخة من التطبيق. يرجى التحديث إلى آخر إصدار للاستمرار."
   },
