@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:05:20.406Z",
-  "updatedAtMs": 1798574720655,
+  "updatedAt": "2026-12-29T20:05:24.617Z",
+  "updatedAtMs": 1798574724853,
   "sections": {
     "live": true,
     "matches": true,
@@ -104,7 +104,8 @@
     "speedSec": 26
   },
   "disabledServers": [
-    "ahmad"
+    "ahmad",
+    "oscar"
   ],
   "disabledVodServers": [
     "vod_s3",
