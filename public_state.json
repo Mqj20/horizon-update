@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:08:10.929Z",
-  "updatedAtMs": 1798553291150,
+  "updatedAt": "2026-12-29T15:05:55.592Z",
+  "updatedAtMs": 1798556755800,
   "sections": {
     "live": true,
     "matches": true,
@@ -14,7 +14,7 @@
     "xtream": false
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "مغلق حاليآ",
     "message": "مغلق حاليآ"
   },
