@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29T15:37:18.493Z",
-  "updatedAtMs": 1798558638727,
+  "updatedAtMs": 1798558693224,
   "sections": {
     "live": true,
     "matches": true,
@@ -166,7 +166,22 @@
       "حماية وأمان محدثان مع الحفاظ على الأيقونات الـ 12 المتغيرة مع الثيم"
     ]
   },
-  "adminMatches": [],
+  "adminMatches": [
+    {
+      "id": "ys_97142007",
+      "homeTeam": "الطلبة",
+      "awayTeam": "الموصل",
+      "homeLogo": "https://imgs.ysscores.com/teams/64/9541695656866.png",
+      "awayLogo": "https://imgs.ysscores.com/teams/64/17747232332165.png",
+      "league": "دوري نجوم العراق",
+      "timeLabel": "6:00 م",
+      "status": "live",
+      "channelName": "العراقية الرياضية",
+      "streamUrl": "",
+      "kickoffEpochMs": 1798556400000,
+      "updatedAt": "2026-12-29T15:38:12.938Z"
+    }
+  ],
   "notifications": [
     {
       "id": "ntf_1798557539198",
@@ -205,6 +220,6 @@
       "createdAtMs": 1798226735881
     }
   ],
-  "matchesUpdatedAtMs": 1798230573095,
+  "matchesUpdatedAtMs": 1798558693224,
   "notifsUpdatedAtMs": 1798557539697
 }
