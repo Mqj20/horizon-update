@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T13:15:35.847Z",
-  "updatedAtMs": 1798809336096,
+  "updatedAt": "2027-01-01T13:15:36.933Z",
+  "updatedAtMs": 1798809337196,
   "sections": {
     "live": true,
     "matches": true,
@@ -142,11 +142,12 @@
   "versionControl": {
     "minSupportedVersionCode": 0,
     "disabledVersionCodes": [
+      2,
       20100,
       20200,
       20301,
       30000,
-      70020,
+      70030,
       70040,
       70050
     ],
